@@ -3,223 +3,625 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Khelora Ludo - Official Multiplayer Ludo Game APK Download</title>
-  <meta name="description" content="Download Khelora Ludo official Android APK (11 MB). Play Multiplayer Online Rooms, Offline Bluetooth, Pass & Play, Grandmaster AI, and Tournaments!" />
-  <meta name="keywords" content="Khelora Ludo, Khelora Ludo APK download, Multiplayer Ludo game, Bluetooth Ludo, Android Ludo game" />
+  <title>Khelora Ludo — Official Multiplayer Ludo Game (APK)</title>
+  <meta name="description" content="Download Khelora Ludo Official Android APK (11 MB). Play Online Multiplayer Rooms, Offline Bluetooth, Pass & Play, Grandmaster AI, and Tournaments!" />
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-    body {
-      background: radial-gradient(circle at top, #1b1448 0%, #0b091e 70%);
-      color: #ffffff;
-      line-height: 1.6;
-      min-height: 100vh;
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap');
+
+    :root {
+      --bg-cream: #fef6e4;
+      --card-peach: #fff3db;
+      --card-sky: #e0f2fe;
+      --card-mint: #dcfce7;
+      --card-lavender: #f3e8ff;
+      --card-rose: #ffe4e6;
+      --red-grad: linear-gradient(135deg, #fb7185 0%, #e11d48 100%);
+      --green-grad: linear-gradient(135deg, #34d399 0%, #059669 100%);
+      --yellow-grad: linear-gradient(135deg, #fde047 0%, #f59e0b 100%);
+      --blue-grad: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
+      --purple-grad: linear-gradient(135deg, #a78bfa 0%, #6d28d9 100%);
     }
-    .container { max-width: 960px; margin: 0 auto; padding: 24px 18px; }
-    
-    /* Navbar */
-    header {
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: linear-gradient(180deg, #fef6e4 0%, #fdecc8 50%, #fce7f3 100%);
+      color: #1e293b;
+      line-height: 1.5;
+      padding-bottom: 64px;
+    }
+
+    h1, h2, h3, .game-font {
+      font-family: 'Fredoka', sans-serif;
+    }
+
+    .container { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+
+    /* Colorful Compact Hero Banner */
+    .hero-banner {
+      background: linear-gradient(135deg, #2563eb 0%, #7c3aed 52%, #e11d48 100%);
+      color: #fef9c3;
+      border-bottom-left-radius: 32px;
+      border-bottom-right-radius: 32px;
+      box-shadow: 0 12px 28px rgba(124, 58, 237, 0.24);
+      padding-bottom: 42px;
+    }
+
+    /* Compact Navbar */
+    nav { padding: 14px 0; }
+    .nav-bar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding-bottom: 24px;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
+      background: rgba(254, 243, 199, 0.16);
+      backdrop-filter: blur(10px);
+      border: 1.5px solid rgba(254, 240, 138, 0.35);
+      padding: 8px 16px;
+      border-radius: 99px;
     }
-    .brand { font-size: 1.4rem; font-weight: 800; letter-spacing: 0.5px; color: #ffd166; }
-    .brand span { color: #ffffff; }
-    .nav-badge {
-      background: rgba(255, 209, 102, 0.15);
-      color: #ffd166;
-      padding: 5px 12px;
-      border-radius: 20px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      border: 1px solid rgba(255, 209, 102, 0.3);
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #fef9c3;
+      font-size: 1.15rem;
+      font-weight: 700;
     }
-
-    /* Hero Section */
-    .hero {
-      text-align: center;
-      padding: 50px 10px 40px;
-    }
-    .app-icon-box {
-      width: 96px;
-      height: 96px;
-      margin: 0 auto 20px;
-      border-radius: 22px;
-      background: linear-gradient(135deg, #ff9f1c, #e71d36);
+    .brand-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--yellow-grad);
+      color: #78350f;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 2.8rem;
-      box-shadow: 0 12px 30px rgba(231, 29, 54, 0.4);
-      border: 2px solid rgba(255,255,255,0.2);
-    }
-    h1 {
-      font-size: 2.3rem;
-      font-weight: 800;
-      margin-bottom: 12px;
-      background: linear-gradient(to right, #ffffff, #ffd166);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .subtitle {
-      color: #b8c1ec;
       font-size: 1.05rem;
-      max-width: 600px;
-      margin: 0 auto 28px;
+      box-shadow: 0 3px 0 #b45309;
+    }
+    .nav-menu { display: flex; align-items: center; gap: 18px; }
+    .nav-menu a {
+      color: #fef9c3;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+    .nav-menu a:hover { color: #fde047; }
+    .nav-btn {
+      background: var(--yellow-grad);
+      color: #78350f !important;
+      padding: 6px 15px;
+      border-radius: 99px;
+      font-size: 0.85rem !important;
+      box-shadow: 0 3px 0 #b45309;
     }
 
-    /* Download Button */
-    .download-btn {
+    /* Normal-Sized Hero Grid */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      align-items: center;
+      padding-top: 24px;
+    }
+    .tag-chip {
+      display: inline-block;
+      background: rgba(254, 240, 138, 0.2);
+      border: 1.5px solid #fde047;
+      color: #fef08a;
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 4px 12px;
+      border-radius: 99px;
+      margin-bottom: 12px;
+    }
+    .hero-title {
+      font-size: clamp(1.75rem, 3.8vw, 2.5rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: #fffbeb;
+      margin-bottom: 12px;
+    }
+    .hero-title span { color: #fde047; }
+    .hero-desc {
+      font-size: 0.96rem;
+      color: #f3e8ff;
+      margin-bottom: 22px;
+      font-weight: 600;
+      max-width: 480px;
+    }
+
+    /* Normal-Sized 3D Download Button */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn-dl {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      background: linear-gradient(135deg, #06d6a0, #00b4d8);
-      color: #061320;
-      font-weight: 800;
-      font-size: 1.1rem;
-      padding: 16px 34px;
-      border-radius: 50px;
+      background: var(--green-grad);
+      color: #ecfdf5;
       text-decoration: none;
-      box-shadow: 0 10px 25px rgba(6, 214, 160, 0.35);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.02rem;
+      font-weight: 600;
+      padding: 12px 24px;
+      border-radius: 16px;
+      border: 2px solid #a7f3d0;
+      box-shadow: 0 5px 0 #047857, 0 10px 20px rgba(0, 0, 0, 0.22);
+      transition: transform 0.15s;
     }
-    .download-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 14px 32px rgba(6, 214, 160, 0.5);
+    .btn-dl:hover { transform: translateY(-2px); }
+    .btn-dl:active { transform: translateY(3px); box-shadow: 0 2px 0 #047857; }
+    .btn-dl small {
+      display: block;
+      font-size: 0.72rem;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      opacity: 0.92;
     }
-    .meta-pills {
+
+    .btn-rel {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(254, 243, 199, 0.16);
+      border: 1.5px solid rgba(254, 240, 138, 0.5);
+      color: #fef9c3;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 12px 18px;
+      border-radius: 14px;
+    }
+    .btn-rel:hover { background: rgba(254, 243, 199, 0.26); }
+
+    .mini-badges {
       display: flex;
-      justify-content: center;
       flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 18px;
-      font-size: 0.85rem;
-      color: #94a1b2;
+      gap: 8px;
+      margin-top: 16px;
     }
-    .pill {
-      background: rgba(255,255,255,0.06);
-      padding: 5px 12px;
+    .mini-badges span {
+      background: rgba(30, 27, 75, 0.35);
+      color: #fef3c7;
+      padding: 4px 10px;
       border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
     }
 
-    /* Features Grid */
-    .section-title {
+    /* Compact Soft-Cream Board Card (No Pure White) */
+    .board-box {
+      background: var(--card-peach);
+      border-radius: 24px;
+      padding: 16px;
+      border: 4px solid #fbbf24;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.24);
+      color: #1e293b;
       text-align: center;
-      font-size: 1.5rem;
-      margin: 45px 0 24px;
-      color: #ffffff;
+      max-width: 270px;
+      margin: 0 auto;
     }
-    .grid {
+    .board-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: #fde68a;
+      padding: 10px;
       border-radius: 16px;
-      padding: 22px;
-      transition: border-color 0.2s;
+      margin-bottom: 12px;
+      position: relative;
     }
-    .card:hover { border-color: rgba(255, 209, 102, 0.4); }
-    .card-icon { font-size: 1.8rem; margin-bottom: 10px; }
-    .card h3 { font-size: 1.1rem; margin-bottom: 6px; color: #ffd166; }
-    .card p { font-size: 0.92rem; color: #b8c1ec; }
+    .mid-crown {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 38px;
+      height: 38px;
+      background: #fef3c7;
+      border: 3px solid #f59e0b;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+    .q-tile {
+      height: 74px;
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #fefce8;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.35rem;
+      box-shadow: inset 0 -4px 0 rgba(0,0,0,0.18);
+    }
+    .q-tile small {
+      font-size: 0.66rem;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+    .qt-red { background: var(--red-grad); }
+    .qt-green { background: var(--green-grad); }
+    .qt-yellow { background: var(--yellow-grad); color: #78350f; }
+    .qt-blue { background: var(--blue-grad); }
 
-    /* Install Guide */
-    .install-box {
-      margin-top: 45px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 16px;
-      padding: 24px;
+    .board-box h3 { font-size: 1.15rem; color: #78350f; }
+    .board-box p { font-size: 0.8rem; color: #92400e; font-weight: 700; }
+
+    /* Sections */
+    .section { padding: 44px 0 12px; }
+    .sec-head { text-align: center; margin-bottom: 26px; }
+    .sec-pill {
+      display: inline-block;
+      background: #fde68a;
+      color: #92400e;
+      font-weight: 800;
+      font-size: 0.76rem;
+      padding: 4px 12px;
+      border-radius: 99px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
     }
-    .install-box h3 { margin-bottom: 12px; color: #06d6a0; }
-    .install-box ol { padding-left: 20px; color: #d1d5db; font-size: 0.95rem; }
-    .install-box li { margin-bottom: 8px; }
+    .sec-head h2 { font-size: 1.65rem; color: #1e1b4b; }
+
+    /* Compact Colorful Mode Cards */
+    .modes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .mode-card {
+      border-radius: 20px;
+      padding: 20px 18px;
+      color: #fefce8;
+      transition: transform 0.2s;
+    }
+    .mode-card:hover { transform: translateY(-4px); }
+    .mc-blue { background: var(--blue-grad); box-shadow: 0 6px 0 #0369a1; }
+    .mc-green { background: var(--green-grad); box-shadow: 0 6px 0 #047857; }
+    .mc-red { background: var(--red-grad); box-shadow: 0 6px 0 #be123c; }
+    .mc-purple { background: var(--purple-grad); box-shadow: 0 6px 0 #4c1d95; }
+
+    .mc-ico {
+      width: 42px;
+      height: 42px;
+      background: rgba(254, 249, 195, 0.24);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+    .mode-card h3 { font-size: 1.12rem; margin-bottom: 5px; }
+    .mode-card p { font-size: 0.86rem; font-weight: 600; opacity: 0.95; }
+
+    /* Pastel Sky Install Box (No White) */
+    .install-panel {
+      margin-top: 48px;
+      background: var(--card-sky);
+      border: 3px solid #38bdf8;
+      border-radius: 24px;
+      padding: 26px 20px;
+      box-shadow: 0 8px 0 #7dd3fc;
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .step-item {
+      background: #f0f9ff;
+      border-radius: 16px;
+      padding: 16px;
+      border: 1.5px dashed #0284c7;
+    }
+    .step-badge {
+      display: inline-block;
+      background: var(--blue-grad);
+      color: #f0f9ff;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 0.8rem;
+      padding: 3px 12px;
+      border-radius: 99px;
+      margin-bottom: 8px;
+    }
+    .step-item h4 { font-size: 1rem; margin-bottom: 4px; color: #0c4a6e; }
+    .step-item p { font-size: 0.85rem; color: #334155; font-weight: 600; }
+
+    /* Pastel Lavender/Cream FAQ (No White) */
+    .faq-list {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    details {
+      background: var(--card-peach);
+      border: 2px solid #f59e0b;
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    summary {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #78350f;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: '+';
+      background: #fde68a;
+      color: #92400e;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+    }
+    details[open] summary::after { content: '−'; }
+    details p { margin-top: 8px; color: #451a03; font-weight: 600; font-size: 0.86rem; }
 
     /* Footer */
     footer {
-      margin-top: 50px;
-      padding-top: 24px;
-      border-top: 1px solid rgba(255,255,255,0.08);
+      margin-top: 52px;
+      background: linear-gradient(135deg, #1e1b4b 0%, #4c1d95 100%);
+      color: #fef3c7;
+      padding: 30px 16px;
       text-align: center;
-      font-size: 0.88rem;
-      color: #94a1b2;
+      border-top-left-radius: 28px;
+      border-top-right-radius: 28px;
     }
-    footer a { color: #ffd166; text-decoration: none; margin: 0 8px; }
-    footer a:hover { text-decoration: underline; }
+    .f-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin: 12px 0;
+      font-size: 0.88rem;
+    }
+    .f-links a { color: #fde047; text-decoration: none; font-weight: 700; }
+    .f-links a:hover { text-decoration: underline; }
+
+    /* Compact Mobile Bottom Dock */
+    .mobile-dock {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #1e1b4b;
+      border-top: 2px solid #fbbf24;
+      padding: 8px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 99;
+    }
+    .dock-text strong { display: block; color: #fef9c3; font-size: 0.88rem; }
+    .dock-text span { color: #fde047; font-size: 0.72rem; font-weight: 700; }
+    .dock-btn {
+      background: var(--green-grad);
+      color: #ecfdf5;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 0.86rem;
+      padding: 8px 16px;
+      border-radius: 12px;
+      text-decoration: none;
+      box-shadow: 0 3px 0 #047857;
+    }
+
+    @media (max-width: 768px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .hero-desc { margin: 0 auto 20px; }
+      .btn-row, .mini-badges { justify-content: center; }
+      .board-box { margin-top: 12px; }
+      .nav-menu a:not(.nav-btn) { display: none; }
+    }
+    @media (min-width: 769px) {
+      .mobile-dock { display: none; }
+      body { padding-bottom: 0; }
+    }
   </style>
 </head>
 <body>
+
+  <!-- Colorful Hero Banner -->
+  <div class="hero-banner">
+    <div class="container">
+      <nav>
+        <div class="nav-bar">
+          <a href="#" class="brand game-font">
+            <div class="brand-icon">🎲</div>
+            <span>Khelora Ludo</span>
+          </a>
+          <div class="nav-menu">
+            <a href="#modes">Modes</a>
+            <a href="#install">Install</a>
+            <a href="#faq">FAQ</a>
+            <a href="https://github.com/kheloraludo/kheloraludo.github.io/releases/download/v26.12.06/Khelora-Free.apk" class="nav-btn game-font">Download APK</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="hero-grid">
+        <div>
+          <div class="tag-chip">✨ Official v26.12.06 • Direct APK</div>
+          <h1 class="hero-title">Roll the Dice &amp;<br><span>Rule the Ludo Arena!</span></h1>
+          <p class="hero-desc">
+            India's ultra-light, colorful multiplayer Ludo game! Play live in Online Rooms, connect via Offline Bluetooth, chat with voice, and win tournaments.
+          </p>
+
+          <div class="btn-row">
+            <a href="https://github.com/kheloraludo/kheloraludo.github.io/releases/download/v26.12.06/Khelora-Free.apk" class="btn-dl">
+              <span>⬇️</span>
+              <div>
+                <div>Download Official APK</div>
+                <small>Khelora-Free.apk • 11 MB • Android 8.0+</small>
+              </div>
+            </a>
+
+            <a href="https://github.com/kheloraludo/kheloraludo.github.io/releases" target="_blank" class="btn-rel">
+              📦 Release Notes
+            </a>
+          </div>
+
+          <div class="mini-badges">
+            <span>🛡️ SHA-256 Verified</span>
+            <span>📶 Offline Bluetooth</span>
+            <span>🎙️ Live Voice Chat</span>
+          </div>
+        </div>
+
+        <!-- Soft-Cream Colorful Ludo Board Card -->
+        <div>
+          <div class="board-box">
+            <div class="board-grid">
+              <div class="mid-crown">👑</div>
+              <div class="q-tile qt-red">🎲<small>Online</small></div>
+              <div class="q-tile qt-green">📶<small>Bluetooth</small></div>
+              <div class="q-tile qt-yellow">🏆<small>Tournaments</small></div>
+              <div class="q-tile qt-blue">🤖<small>Smart AI</small></div>
+            </div>
+            <h3>Khelora Ludo</h3>
+            <p>4 Colorful Modes • Zero Lag Fun</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="container">
-    <header>
-      <div class="brand">🎲 KHELORA <span>LUDO</span></div>
-      <div class="nav-badge">Official Release • v26.12</div>
-    </header>
+    <!-- Colorful Game Modes -->
+    <section id="modes" class="section">
+      <div class="sec-head">
+        <div class="sec-pill">🎮 Non-Stop Action</div>
+        <h2>Choose Your Favorite Mode</h2>
+      </div>
 
-    <section class="hero">
-      <div class="app-icon-box">👑</div>
-      <h1>Play Classic Multiplayer Ludo</h1>
-      <p class="subtitle">
-        Fast, lightweight, and action-packed Ludo experience. Challenge friends in Online Rooms, play Offline via Bluetooth, or compete in exciting tournaments!
-      </p>
+      <div class="modes-grid">
+        <div class="mode-card mc-blue">
+          <div class="mc-ico">🌐</div>
+          <h3>Online Rooms</h3>
+          <p>Create private rooms with instant codes to play with friends anywhere, plus live voice &amp; chat!</p>
+        </div>
 
-      <!-- NICHER href="..." ER JAYGAY APNAR GITHUB RELEASE APK LINK PASTE KORUN -->
-      <a href="https://github.com/kheloraludo/kheloraludo.github.io/releases/download/v26.12.06/Khelora-Free.apk" class="download-btn" download>
-        ⬇️ Download Official APK (11 MB)
-      </a>
+        <div class="mode-card mc-green">
+          <div class="mc-ico">📶</div>
+          <h3>Offline Bluetooth</h3>
+          <p>No internet? Connect two Android phones directly via Bluetooth for lag-free local matches.</p>
+        </div>
 
-      <div class="meta-pills">
-        <span class="pill">📱 Android 8.0+</span>
-        <span class="pill">📦 Size: ~11 MB</span>
-        <span class="pill">🛡️ 100% Safe & Verified</span>
-        <span class="pill">🎮 Free to Play</span>
+        <div class="mode-card mc-red">
+          <div class="mc-ico">🏆</div>
+          <h3>Tournaments</h3>
+          <p>Compete in community Ludo tournaments, earn daily rewards, and unlock custom boards &amp; dice!</p>
+        </div>
+
+        <div class="mode-card mc-purple">
+          <div class="mc-ico">🤖</div>
+          <h3>AI &amp; Pass-Play</h3>
+          <p>Challenge Grandmaster AI bots or gather family around one phone for classic Pass &amp; Play fun.</p>
+        </div>
       </div>
     </section>
 
-    <h2 class="section-title">🔥 Game Modes & Features</h2>
-    <div class="grid">
-      <div class="card">
-        <div class="card-icon">🌐</div>
-        <h3>Online Multiplayer Rooms</h3>
-        <p>Create private rooms with custom codes to play with friends or join quick online matches anytime.</p>
+    <!-- Soft-Sky Install Guide -->
+    <section id="install" class="install-panel">
+      <div class="sec-head" style="margin-bottom: 8px;">
+        <div class="sec-pill">📲 Quick Setup</div>
+        <h2>Install in 3 Easy Steps</h2>
       </div>
-      <div class="card">
-        <div class="card-icon">📶</div>
-        <h3>Offline Bluetooth Mode</h3>
-        <p>No internet? Connect two phones directly via Bluetooth and enjoy lag-free Ludo matches anywhere.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon">🤖</div>
-        <h3>Grandmaster AI & Pass-Play</h3>
-        <p>Sharpen your skills against smart AI bots or play together on a single device with family.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon">🏆</div>
-        <h3>Tournaments & Rewards</h3>
-        <p>Participate in community tournaments, unlock custom dice & boards, and collect daily rewards.</p>
-      </div>
-    </div>
 
-    <div class="install-box">
-      <h3>📲 How to Install Khelora Ludo APK</h3>
-      <ol>
-        <li>Tap the <strong>Download Official APK (11 MB)</strong> button above.</li>
-        <li>Open the downloaded <code>Khelora-Ludo.apk</code> file from your browser's Downloads folder.</li>
-        <li>If prompted, enable <strong>"Allow from this source"</strong> in your Android settings and tap <strong>Install</strong>.</li>
-      </ol>
-    </div>
+      <div class="steps-grid">
+        <div class="step-item">
+          <span class="step-badge">Step 1</span>
+          <h4>Download Khelora-Free.apk</h4>
+          <p>Tap the green <strong>Download Official APK</strong> button above to download the ~11 MB installer directly.</p>
+        </div>
+        <div class="step-item">
+          <span class="step-badge">Step 2</span>
+          <h4>Allow Browser Install</h4>
+          <p>Open <code>Khelora-Free.apk</code> from Downloads. If prompted, tap <strong>Settings</strong> and enable <strong>"Allow from this source"</strong>.</p>
+        </div>
+        <div class="step-item">
+          <span class="step-badge">Step 3</span>
+          <h4>Sign In &amp; Roll the Dice!</h4>
+          <p>Tap <strong>Install</strong>, open Khelora Ludo, sign in with one tap via Google, and start playing!</p>
+        </div>
+      </div>
+    </section>
 
-    <footer>
-      <p>© 2026 Khelora Ludo • Developed by Colo (India)</p>
-      <p style="margin-top: 8px;">
-        <a href="https://riqnduxyz.github.io/" target="_blank">Privacy Policy & Terms</a> •
-        <a href="mailto:kheloraludoarena@gmail.com">Support Email</a> •
-        <a href="https://t.me/KheloraSupport" target="_blank">Telegram Support</a>
-      </p>
-    </footer>
+    <!-- Soft-Peach FAQ -->
+    <section id="faq" class="section">
+      <div class="sec-head">
+        <div class="sec-pill">❓ Help Center</div>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>Is Khelora-Free.apk 100% safe to install?</summary>
+          <p>Yes! Every official build is digitally signed by the developer with SHA-256 verification and hosted directly on GitHub Releases.</p>
+        </details>
+        <details>
+          <summary>Can I play Khelora Ludo without an internet connection?</summary>
+          <p>Yes! Once signed in, you can play Offline Bluetooth Multiplayer, Local Pass &amp; Play, and Grandmaster AI completely offline.</p>
+        </details>
+        <details>
+          <summary>How do I update the game when a new version comes out?</summary>
+          <p>Visit <strong>kheloraludo.github.io</strong> anytime, tap Download Official APK to get the newest release, and install it over your existing app.</p>
+        </details>
+      </div>
+    </section>
   </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <h3 class="game-font" style="font-size: 1.3rem; color: #fde047;">🎲 Khelora Ludo</h3>
+      <p style="font-size: 0.85rem; margin-top: 2px; font-weight: 700;">Developed by Colo (India)</p>
+      <div class="f-links">
+        <a href="https://github.com/kheloraludo/kheloraludo.github.io/releases/download/v26.12.06/Khelora-Free.apk">Direct APK Download</a>
+        <a href="https://github.com/kheloraludo/kheloraludo.github.io/releases" target="_blank">GitHub Releases</a>
+        <a href="https://riqnduxyz.github.io/" target="_blank">Privacy Policy &amp; Terms</a>
+        <a href="mailto:kheloraludoarena@gmail.com">Support Email</a>
+        <a href="https://t.me/KheloraSupport" target="_blank">Telegram Support</a>
+      </div>
+      <p style="font-size: 0.78rem; opacity: 0.8;">© 2026 Khelora Ludo. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Compact Mobile Bottom Dock -->
+  <div class="mobile-dock">
+    <div class="dock-text">
+      <strong>🎲 Khelora Ludo (v26.12.06)</strong>
+      <span>✓ 11 MB • Direct Official APK</span>
+    </div>
+    <a href="https://github.com/kheloraludo/kheloraludo.github.io/releases/download/v26.12.06/Khelora-Free.apk" class="dock-btn">
+      ⬇️ Download
+    </a>
+  </div>
+
 </body>
 </html>
